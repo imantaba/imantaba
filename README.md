@@ -36,9 +36,12 @@
 - 🧠 Optional `--explain` AI mode — privacy-safe findings to the Claude API (never raw specs/secrets)
 - 🔒 `--lint-secrets` and NetworkPolicy hints; chaos-testing suite; v1 + v2 shipped
 
-<a href="https://github.com/imantaba/kubeagent">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=imantaba&repo=kubeagent&theme=react&hide_border=true&bg_color=0d1117" alt="kubeagent" />
-</a>
+<p>
+  <a href="https://github.com/imantaba/kubeagent"><img src="https://img.shields.io/badge/repo-kubeagent-326ce5?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://img.shields.io/github/stars/imantaba/kubeagent?style=for-the-badge&color=f8c517&logo=github" />
+  <img src="https://img.shields.io/github/languages/top/imantaba/kubeagent?style=for-the-badge&color=00add8&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/github/last-commit/imantaba/kubeagent?style=for-the-badge&color=5f2eea" />
+</p>
 
 ---
 
@@ -78,16 +81,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=imantaba&show_icons=true&hide_border=true&theme=react&bg_color=0d1117&icon_color=326ce5&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imantaba&layout=compact&hide_border=true&theme=react&bg_color=0d1117&langs_count=8" />
+<p>
+  <img src="https://img.shields.io/github/followers/imantaba?style=for-the-badge&color=326ce5&logo=github&logoColor=white&label=Followers" />
+  <img src="https://img.shields.io/github/stars/imantaba?style=for-the-badge&color=f8c517&logo=github&label=Total%20Stars" />
+</p>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=imantaba&hide_border=true&theme=react&background=0d1117&ring=326ce5&fire=5f2eea&currStreakLabel=326ce5" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=imantaba&theme=discord&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" />
+<img src="https://streak-stats.demolab.com/?user=imantaba&hide_border=true&theme=react&background=0d1117&ring=326ce5&fire=5f2eea&currStreakLabel=326ce5" alt="streak" />
 
 </div>
 
