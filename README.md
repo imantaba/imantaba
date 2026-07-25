@@ -1,8 +1,6 @@
 <!-- Profile README for github.com/imantaba -->
 
-<a href="https://github.com/imantaba">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0db7ed,50:326ce5,100:5f2eea&height=200&section=header&text=Iman%20Tabatabaei%20nejad&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Senior%20DevOps%20Engineer%20%7C%20Kubernetes%20%7C%20Platform%20%26%20AI%20Infra&descAlignY=58&descSize=18" width="100%" />
-</a>
+<img src="./assets/header.svg" width="100%" alt="Iman Tabatabaei nejad — Senior DevOps Engineer" />
 
 <div align="center">
 
